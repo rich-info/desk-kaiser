@@ -1,0 +1,5 @@
+{
+  "extends": "@desk-kaiser/tsconfig/node.json",
+  "include": ["src"],
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" }
+}

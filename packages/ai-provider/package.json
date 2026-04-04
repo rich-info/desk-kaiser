@@ -1,0 +1,28 @@
+{
+  "name": "@desk-kaiser/ai-provider",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/openai": "^0.4.0",
+    "@langchain/ollama": "^0.2.0",
+    "@desk-kaiser/config": "workspace:*",
+    "@desk-kaiser/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0",
+    "@desk-kaiser/tsconfig": "workspace:*",
+    "@desk-kaiser/eslint-config": "workspace:*"
+  }
+}

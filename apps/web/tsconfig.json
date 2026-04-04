@@ -1,0 +1,10 @@
+{
+  "extends": "@desk-kaiser/tsconfig/react.json",
+  "include": ["src"],
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": { "@/*": ["./src/*"] }
+  }
+}

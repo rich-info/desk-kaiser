@@ -1,0 +1,39 @@
+{
+  "name": "@desk-kaiser/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup src/index.ts --format esm --dts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "@hono/node-server": "^1.13.0",
+    "@hono/zod-validator": "^0.4.0",
+    "drizzle-orm": "^0.45.0",
+    "zod": "^3.24.0",
+    "@desk-kaiser/database": "workspace:*",
+    "@desk-kaiser/config": "workspace:*",
+    "@desk-kaiser/shared": "workspace:*",
+    "@desk-kaiser/ai-provider": "workspace:*",
+    "@desk-kaiser/agent-core": "workspace:*",
+    "@desk-kaiser/agent-email": "workspace:*",
+    "@desk-kaiser/agent-planner": "workspace:*",
+    "@desk-kaiser/agent-reporting": "workspace:*",
+    "@desk-kaiser/auth": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "tsup": "^8.5.0",
+    "vitest": "^3.1.0",
+    "@desk-kaiser/tsconfig": "workspace:*",
+    "@desk-kaiser/eslint-config": "workspace:*"
+  }
+}
